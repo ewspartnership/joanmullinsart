@@ -214,7 +214,8 @@ def hung(w):
             # Other works on paper: a typical wide mount and a thin charcoal frame (Steph's choice, 10 Nov).
             style, fw, mx, mt, mb = 'mounted', 1.2, 7, 7, 8
     elif w.get('framed'):
-        style, fw, mx, mt, mb = 'oak', 3, 0, 0, 0
+        # Framed works without Joan's own frame in FRAMES: the same dark brown frame as the works on paper, with no mount (Steph, 2 Dec 2026).
+        style, fw, mx, mt, mb = 'darkframe', 1.2, 0, 0, 0
     else:
         style, fw, mx, mt, mb = 'bare', 0, 0, 0, 0
     pw, ph = shown_size(w)
@@ -242,7 +243,7 @@ def min_gap(r):
 def wall_view(w):
     """The painting at true size on a wall, when its size is known: small ones beside a side table, the rest above a cabinet.
     Works on paper are shown mounted: poems in a frame like Joan's own, others in a typical mount and thin black frame (not included unless recorded as framed);
-    works recorded as framed are shown in Joan's own frame where FRAMES has it, otherwise oils in a plain oak frame; other oils hang bare.
+    works recorded as framed are shown in Joan's own frame where FRAMES has it, otherwise oils in the dark brown frame used for the works on paper; other oils hang bare.
     The note never says a work is framed (Steph, 19 Nov 2026)."""
     r = room_for(w)
     if not r:

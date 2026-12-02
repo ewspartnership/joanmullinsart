@@ -174,7 +174,7 @@ p { margin: 0; }
   /* a slimmer moulding with some depth: light catching its top edge, and a soft shadow it casts onto the mount */
   box-shadow: 0 2px 5px rgba(40,32,25,.28), 0 9px 24px rgba(40,32,25,.16), inset 1px 2px 4px rgba(60,40,25,.22); }
 .wall .hang.poem img { box-shadow: 0 0 0 calc(1.6 * var(--s) * 100cqw / var(--rw)) #FBFAF7, 0 0 0 calc(1.6 * var(--s) * 100cqw / var(--rw) + 1.5px) #E2DACB; }
-.wall .hang.oak { border-color: #B8925F; border-image: linear-gradient(135deg, #C9A574, #A98352) 1; }
+.wall .hang.darkframe { border-color: #4E4B47; border-image: linear-gradient(135deg, #5A5753, #46433F) 1; } /* default frame for framed oils: the works-on-paper frame (Steph, 2 Dec 2026) */
 /* Two wall pictures for a set of sheets: side by side on wider screens, one above the other on a phone */
 .walls2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
 @media (max-width: 700px) { .walls2 { grid-template-columns: 1fr; } }

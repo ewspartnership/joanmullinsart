@@ -849,7 +849,7 @@
   "place": "",
   "status": "available",
   "price": 500,
-  "text": "A figure stands on a beach, her clothing forming the shape of a ship's prow; behind her, figures seem to appear from out of the book's pages.",
+  "text": "A figure stands on a beach, her clothing forming the shape of a ship's prow and trailing off into a beach. Behind her, figures seem to appear from out of the book's pages.",
   "alt": "Watercolour of a pale figure on a beach, her flowing robe shaped like a ship's prow, beside yellow lilies and figures emerging from the pages of an old book.",
   "img": [
    916,
@@ -943,7 +943,7 @@
    740,
    988
   ],
-  "framed": false
+  "framed": true
  },
  {
   "id": "089",
@@ -1244,7 +1244,7 @@
   "year": "2023",
   "place": "",
   "status": "available",
-  "price": 800,
+  "price": 750,
   "text": "The idea of fish bones and skeletons of creatures was the beginning for this painting. I wanted to retain a feeling of spiky fish bones, as well as movement of the sea and the shore against which the shells and bones will be tossed.",
   "alt": "Oil painting of a pale, spiky shell skeleton curling in a swirl of blue-green water.",
   "img": [
@@ -1332,7 +1332,7 @@
   "year": "2025",
   "place": "",
   "status": "available",
-  "price": 800,
+  "price": 950,
   "text": "I have several sea urchin shells and find their complex patterns endlessly fascinating. This painting captures the magic of the shell as well as the power of the water around it.",
   "alt": "Oil painting of two sea urchin shells cradled in a curling blue-green wave.",
   "img": [
@@ -1575,7 +1575,7 @@
   "place": "",
   "status": "available",
   "price": 375,
-  "text": "",
+  "text": "I occasionally really enjoy copying something from an artist in the past whose works I admire. This self-portrait by Delacroix, with its confident brush strokes and his direct gaze, was not painted absolutely accurately, but painted for enjoyment!",
   "alt": "Oil copy of Delacroix's self-portrait: a man with dark wavy hair and a moustache, in a dark coat and green waistcoat, against a warm brown background.",
   "img": [
    1230,
@@ -1684,7 +1684,7 @@
   "year": "2026",
   "place": "",
   "status": "available",
-  "price": 750,
+  "price": 850,
   "text": "I am happy with this painting of an abalone shell on a beach. Far in the distance the line of the sea has a calming effect, while the merging of reality with imagination has resulted in a calm yet interesting painting.",
   "alt": "Oil painting of an abalone shell lying on a pale beach, casting long blue shadows, with the sea far in the distance.",
   "img": [
@@ -1728,7 +1728,7 @@
   "year": "1998",
   "place": "",
   "status": "available",
-  "price": 650,
+  "price": 800,
   "text": "Fish, shells and seaweed tossed by the waves. One of the first paintings in which the idea of the sea and beach were linked.",
   "alt": "Watercolour of fish, shells and seaweed tossed by a breaking wave onto a beach, in blues, lilacs and white.",
   "img": [
@@ -1773,7 +1773,7 @@
   "place": "",
   "status": "available",
   "price": 500,
-  "text": "The idea of all that makes a garden special is here to some extent: roses, water, vegetation, insect life and endless design!",
+  "text": "The idea of all that makes a garden special is here to some extent: roses, water, vegetation and insect life all contribute to the movement and design structure of this work.",
   "alt": "Watercolour design in greys, black and red, combining roses and rosebuds, falling water, leaves and a large veined insect wing.",
   "img": [
    850,
@@ -1816,7 +1816,7 @@
   "year": "1998",
   "place": "",
   "status": "available",
-  "price": 475,
+  "price": 550,
   "text": "I loved the detail on the main shell and contrasted it with the blue of the sea from where it had come.",
   "alt": "Watercolour of a large spiky shell with ridged brown and cream detail, against a deep blue sea.",
   "img": [
@@ -1838,7 +1838,7 @@
   "year": "2018",
   "place": "",
   "status": "available",
-  "price": 950,
+  "price": 800,
   "text": "I am happy with this painting, as I like the way the two very different shells come together to form a whole while at the same time retaining their individual characteristics. The small shells balance the whole.",
   "alt": "Oil painting in blue-greens of two contrasting shells merging into one swirling form, with a starfish and small shells below.",
   "img": [
